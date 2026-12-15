@@ -18,7 +18,7 @@
   .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 40px; }
   header { text-align: center; margin-bottom: 48px; }
   header h1 { font-size: 36px; line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.5px; }
-  header p { font-size: 18px; color: #C7D2E0; margin: 0; }
+  header p { font-size: clamp(15px, 4.2vw, 18px); color: #C7D2E0; margin: 0; text-wrap: balance; }
   h2 {
     font-size: 20px; margin: 0 0 20px;
     color: #F0C04E; letter-spacing: 1px; text-transform: uppercase;
@@ -58,6 +58,16 @@
   }
   .project + .project { margin-top: 24px; }
   .store-note { font-size: 13px; color: #8FA0B5; margin: 0 0 28px; }
+  .features-details summary {
+    cursor: pointer;
+    color: #F0C04E;
+    font-size: 16px; font-weight: 600;
+    list-style: none;
+  }
+  .features-details summary::-webkit-details-marker { display: none; }
+  .features-details summary::after { content: " \25B8"; }
+  .features-details[open] summary { margin-bottom: 20px; }
+  .features-details[open] summary::after { content: " \25BE"; }
   .features { text-align: left; max-width: 540px; margin: 0 auto; }
   .feature { margin-bottom: 18px; }
   .feature h4 { font-size: 16px; margin: 0 0 2px; color: #FFFFFF; }
@@ -95,7 +105,9 @@
       <a class="store-badge" href="https://apps.apple.com/us/app/cape-command-hq/id6833473770"><img src="app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a>
       <p class="store-note">Free for iPhone &middot; Requires iOS 17.0 or later</p>
 
-      <div class="features">
+      <details class="features-details">
+        <summary>Features</summary>
+        <div class="features">
         <div class="feature">
           <h4>Recruit your roster</h4>
           <p>Scout heroes across several power types in rarities from Rookie to Legend. Grow your roster as your Command Center expands.</p>
@@ -116,7 +128,8 @@
           <h4>Prestige with Crisis Protocol</h4>
           <p>When your agency outgrows the city, trigger Crisis Protocol: reset the run and come back stronger, with a permanent mission-reward bonus that stacks with every Protocol.</p>
         </div>
-      </div>
+        </div>
+      </details>
 
       <p class="project-links">
         <a href="https://mmxy87.github.io/cape-command-privacy/">Privacy Policy</a>
