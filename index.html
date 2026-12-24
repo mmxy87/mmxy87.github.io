@@ -91,6 +91,18 @@
   footer a { color: #F0C04E; text-decoration: none; margin: 0 10px; }
   footer a:hover { text-decoration: underline; }
   footer p { margin: 6px 0; }
+
+  h2.section-heading { margin-top: 48px; }
+  .category-pill {
+    display: inline-block;
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .pill-game { border: 1px solid #F0C04E; color: #F0C04E; }
+  .pill-utility { border: 1px solid #7FB3D5; color: #7FB3D5; }
 </style>
 </head>
 <body>
@@ -100,10 +112,11 @@
       <p>Independent developer &mdash; games and apps.</p>
     </header>
 
-    <h2>Projects</h2>
+    <h2>Games</h2>
 
     <div class="project">
       <img class="icon" src="cape-command-icon.png" alt="Cape Command app icon" width="120" height="120">
+      <span class="category-pill pill-game">Game</span>
       <h3>Cape Command</h3>
       <p class="tagline">Run a superhero agency.</p>
       <p class="intro">Cape Command puts you in the Director's chair of a superhero agency. Recruit heroes, match their powers to the threat on the board, keep morale and stamina healthy, and grow your HQ from a single room into an operation that covers the whole city.</p>
@@ -145,7 +158,91 @@
     </div>
 
     <div class="project">
+      <img class="icon" src="euchre-icon.png" alt="Euchre Light app icon" width="120" height="120">
+      <span class="category-pill pill-game">Game</span>
+      <h3>Euchre Light</h3>
+      <p class="tagline">Fast, lightweight card game.</p>
+      <p class="intro">A euchre game that respects your time: tiny download, quick launch, no account, and a partner that plays like a partner. Euchre without the bloat &mdash; open it and start playing.</p>
+      <span class="coming-soon">Coming soon to the App Store</span>
+      <p class="store-note">Free for iPhone and iPad &middot; Requires iOS 17.0 or later</p>
+
+      <details class="features-details">
+        <summary>Features</summary>
+        <div class="features">
+          <img class="asset" src="euchre-header.jpg" alt="Euchre Light &mdash; Fast, lightweight card game" width="1200" height="514" loading="lazy">
+          <div class="feature">
+            <h4>A partner that plays like a partner</h4>
+            <p>Your partner is run by an engine tuned on real euchre strategy. It plays the way a good partner does &mdash; backing your calls, covering when you&rsquo;re short, and going alone when the hand says so. Three difficulty levels, from Relaxed to Sharp.</p>
+          </div>
+          <div class="feature">
+            <h4>Your house rules</h4>
+            <p>Stick the dealer, farmer&rsquo;s hand, ace-no-face, first to 5 or 10 &mdash; set the game up the way your table plays it.</p>
+          </div>
+          <div class="feature">
+            <h4>Built for quick games</h4>
+            <p>Ridiculously fast play speeds, tap to skip ahead, optional auto-play for forced cards, and undo when a tap goes wrong. Interrupted mid-hand? No problem &mdash; your game will pick up right where you left it.</p>
+          </div>
+          <div class="feature">
+            <h4>Lifetime stats</h4>
+            <p>Games, hands, tricks, loners, euchres, streaks, and win rates &mdash; track your progress and see how good you really are. All on your device, never uploaded.</p>
+          </div>
+          <img class="asset" src="euchre-search.jpg" alt="Euchre Light &mdash; Fast, lightweight card game" width="1200" height="800" loading="lazy">
+        </div>
+      </details>
+
+      <p class="project-links">
+        <a href="https://mmxy87.github.io/euchre-privacy/">Privacy Policy</a>
+        <a href="mailto:euchre.support@gmail.com">Support</a>
+      </p>
+    </div>
+
+    <div class="project">
+      <img class="icon" src="quantum-factory-icon.png" alt="Quantum Factory app icon" width="120" height="120">
+      <span class="category-pill pill-game">Game</span>
+      <h3>Quantum Factory</h3>
+      <p class="tagline">Build a lab outside spacetime.</p>
+      <p class="intro">Quantum Factory is an idle game about entangled particles and time loops. Grow a laboratory outside spacetime, bend the laws of physics until they break, and collapse the multiverse to start again stronger.</p>
+      <span class="coming-soon">Coming soon to the App Store</span>
+      <p class="store-note">Free for iPhone &middot; Requires iOS 17.0 or later</p>
+
+      <details class="features-details">
+        <summary>Features</summary>
+        <div class="features">
+          <div class="feature">
+            <h4>Build a lab outside spacetime</h4>
+            <p>Entangle particles, automate production, and grow a factory that runs on quantum weirdness &mdash; even while you&rsquo;re away.</p>
+          </div>
+          <div class="feature">
+            <h4>Break the laws of physics</h4>
+            <p>Paradoxes and time loops turn impossible growth into the plan. The stranger the lab gets, the faster it produces.</p>
+          </div>
+          <div class="feature">
+            <h4>Push the chamber to the edge</h4>
+            <p>Run the reactor hot for bigger yields &mdash; and decide how close to overheating you dare to live.</p>
+          </div>
+          <div class="feature">
+            <h4>Grow your skill tree</h4>
+            <p>Spend what the lab earns on permanent upgrades that reshape how each run plays, and step into anomalous timelines along the way.</p>
+          </div>
+          <div class="feature">
+            <h4>Collapse the multiverse</h4>
+            <p>End the universe on your terms and rebuild stronger. A new Rift bends the lab&rsquo;s rules every week, and Game Center leaderboards track how far you push it.</p>
+          </div>
+          <img class="asset" src="quantum-factory-search.jpg" alt="Quantum Factory &mdash; Build a lab outside spacetime" width="1200" height="800" loading="lazy">
+        </div>
+      </details>
+
+      <p class="project-links">
+        <a href="https://mmxy87.github.io/quantum-factory-privacy/">Privacy Policy</a>
+        <a href="mailto:dataintegrity22@gmail.com">Support</a>
+      </p>
+    </div>
+
+    <h2 class="section-heading">Apps &amp; Utilities</h2>
+
+    <div class="project">
       <img class="icon" src="yieldscape-icon.png" alt="YieldScape app icon" width="120" height="120">
+      <span class="category-pill pill-utility">Utility</span>
       <h3>YieldScape</h3>
       <p class="tagline">Know your profit, every job.</p>
       <p class="intro">YieldScape is built for solo landscapers who want a simple answer to a hard question: did that job actually make money? Schedule the work, price it from your own services, track what it cost, record what you were paid &mdash; and see the profit while the details are still fresh.</p>
@@ -187,45 +284,8 @@
     </div>
 
     <div class="project">
-      <img class="icon" src="euchre-icon.png" alt="Euchre Light app icon" width="120" height="120">
-      <h3>Euchre Light</h3>
-      <p class="tagline">Fast, lightweight card game.</p>
-      <p class="intro">A euchre game that respects your time: tiny download, quick launch, no account, and a partner that plays like a partner. Euchre without the bloat &mdash; open it and start playing.</p>
-      <span class="coming-soon">Coming soon to the App Store</span>
-      <p class="store-note">Free for iPhone and iPad &middot; Requires iOS 17.0 or later</p>
-
-      <details class="features-details">
-        <summary>Features</summary>
-        <div class="features">
-          <img class="asset" src="euchre-header.jpg" alt="Euchre Light &mdash; Fast, lightweight card game" width="1200" height="514" loading="lazy">
-          <div class="feature">
-            <h4>A partner that plays like a partner</h4>
-            <p>Your partner is run by an engine tuned on real euchre strategy. It plays the way a good partner does &mdash; backing your calls, covering when you&rsquo;re short, and going alone when the hand says so. Three difficulty levels, from Relaxed to Sharp.</p>
-          </div>
-          <div class="feature">
-            <h4>Your house rules</h4>
-            <p>Stick the dealer, farmer&rsquo;s hand, ace-no-face, first to 5 or 10 &mdash; set the game up the way your table plays it.</p>
-          </div>
-          <div class="feature">
-            <h4>Built for quick games</h4>
-            <p>Ridiculously fast play speeds, tap to skip ahead, optional auto-play for forced cards, and undo when a tap goes wrong. Interrupted mid-hand? No problem &mdash; your game will pick up right where you left it.</p>
-          </div>
-          <div class="feature">
-            <h4>Lifetime stats</h4>
-            <p>Games, hands, tricks, loners, euchres, streaks, and win rates &mdash; track your progress and see how good you really are. All on your device, never uploaded.</p>
-          </div>
-          <img class="asset" src="euchre-search.jpg" alt="Euchre Light &mdash; Fast, lightweight card game" width="1200" height="800" loading="lazy">
-        </div>
-      </details>
-
-      <p class="project-links">
-        <a href="https://mmxy87.github.io/euchre-privacy/">Privacy Policy</a>
-        <a href="mailto:euchre.support@gmail.com">Support</a>
-      </p>
-    </div>
-
-    <div class="project">
       <img class="icon" src="badger-tracks-icon.png" alt="Badger Tracks app icon" width="120" height="120">
+      <span class="category-pill pill-utility">Utility</span>
       <h3>Badger Tracks</h3>
       <p class="tagline">RTO tracking made easy.</p>
       <p class="intro">Badger Tracks logs your office days automatically when you arrive, shows live progress toward your requirement, and projects where the month lands if you keep your plan. No spreadsheets, no guesswork &mdash; and everything stays on your device.</p>
@@ -257,47 +317,6 @@
       <p class="project-links">
         <a href="https://mmxy87.github.io/badger-tracks-privacy/">Privacy Policy</a>
         <a href="mailto:badgertracks.support@gmail.com">Support</a>
-      </p>
-    </div>
-
-    <div class="project">
-      <img class="icon" src="quantum-factory-icon.png" alt="Quantum Factory app icon" width="120" height="120">
-      <h3>Quantum Factory</h3>
-      <p class="tagline">Build a lab outside spacetime.</p>
-      <p class="intro">Quantum Factory is an idle game about entangled particles and time loops. Grow a laboratory outside spacetime, bend the laws of physics until they break, and collapse the multiverse to start again stronger.</p>
-      <span class="coming-soon">Coming soon to the App Store</span>
-      <p class="store-note">Free for iPhone &middot; Requires iOS 17.0 or later</p>
-
-      <details class="features-details">
-        <summary>Features</summary>
-        <div class="features">
-          <div class="feature">
-            <h4>Build a lab outside spacetime</h4>
-            <p>Entangle particles, automate production, and grow a factory that runs on quantum weirdness &mdash; even while you&rsquo;re away.</p>
-          </div>
-          <div class="feature">
-            <h4>Break the laws of physics</h4>
-            <p>Paradoxes and time loops turn impossible growth into the plan. The stranger the lab gets, the faster it produces.</p>
-          </div>
-          <div class="feature">
-            <h4>Push the chamber to the edge</h4>
-            <p>Run the reactor hot for bigger yields &mdash; and decide how close to overheating you dare to live.</p>
-          </div>
-          <div class="feature">
-            <h4>Grow your skill tree</h4>
-            <p>Spend what the lab earns on permanent upgrades that reshape how each run plays, and step into anomalous timelines along the way.</p>
-          </div>
-          <div class="feature">
-            <h4>Collapse the multiverse</h4>
-            <p>End the universe on your terms and rebuild stronger. A new Rift bends the lab&rsquo;s rules every week, and Game Center leaderboards track how far you push it.</p>
-          </div>
-          <img class="asset" src="quantum-factory-search.jpg" alt="Quantum Factory &mdash; Build a lab outside spacetime" width="1200" height="800" loading="lazy">
-        </div>
-      </details>
-
-      <p class="project-links">
-        <a href="https://mmxy87.github.io/quantum-factory-privacy/">Privacy Policy</a>
-        <a href="mailto:dataintegrity22@gmail.com">Support</a>
       </p>
     </div>
 
